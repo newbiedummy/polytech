@@ -211,7 +211,7 @@ flowchart LR
 |---|---|---|---|---|
 | Высшая математика, ч. 3 | 4 | 16/–/30 | **Э** | [РПД](rza/rpd_687329_vysshaja_matematika_13.03.02_03_24.06.2026.pdf) · [Анн.](rza/annot_687329_vysshaja_matematika_13.03.02_03_24.06.2026.pdf) |
 | Физика, ч. 2 | 5 | 44/14/30 | **Э** | [РПД](rza/rpd_681875_fizika_13.03.02_03.pdf) · [Анн.](rza/annot_681875_fizika_13.03.02_03.pdf) |
-| **ТОЭ. Теория электрических цепей, ч. 1** | 4 | 30/–/44 | **Э**, З | [РПД](rza/rpd_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) · [Анн.](rza/annot_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) |
+| **[ТОЭ. Теория электрических цепей, ч. 1](subjects/toe-cepi/README.md)** | 4 | 30/–/44 | **Э**, З | [РПД](rza/rpd_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) · [Анн.](rza/annot_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) |
 | Промышленная электроника, ч. 1 | 3 | 30/14/– | З | [РПД](rza/rpd_684335_promyshlennaja_elektronika_13.03.02_03.pdf) · [Анн.](rza/annot_684335_promyshlennaja_elektronika_13.03.02_03.pdf) |
 | Компьютерные технологии | 3 | 14/14/– | ЗО | [РПД](rza/rpd_648818_kompjuternye_tehnologii_13.03.02_03.pdf) · [Анн.](rza/annot_648818_kompjuternye_tehnologii_13.03.02_03.pdf) |
 | Компьютерная графика | 3 | –/–/30 | З | [РПД](rza/rpd_686129_kompjuternaja_grafika_13.03.02_03.pdf) · [Анн.](rza/annot_686129_kompjuternaja_grafika_13.03.02_03.pdf) |
@@ -225,7 +225,7 @@ flowchart LR
 
 | Дисциплина | з.е. | Лек/Лаб/Пр | Контроль | Документы |
 |---|---|---|---|---|
-| **ТОЭ. Теория электрических цепей, ч. 2** | 6 | 30/30/30 | **Э**, **КП** | [РПД](rza/rpd_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) · [Анн.](rza/annot_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) |
+| **[ТОЭ. Теория электрических цепей, ч. 2](subjects/toe-cepi/README.md)** | 6 | 30/30/30 | **Э**, **КП** | [РПД](rza/rpd_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) · [Анн.](rza/annot_669307_teoreticheskie_osnovy_elektrotehniki_teorija_elektricheskih_tsepej_13.03.02_03.pdf) |
 | Промышленная электроника, ч. 2 | 4 | 30/14/– | **Э** | [РПД](rza/rpd_684335_promyshlennaja_elektronika_13.03.02_03.pdf) · [Анн.](rza/annot_684335_promyshlennaja_elektronika_13.03.02_03.pdf) |
 | Сопротивление материалов | 3 | 30/14/30 | **Э** | [РПД](rza/rpd_685678_soprotivlenie_materialov_13.03.02_03_24.06.2026.pdf) · [Анн.](rza/annot_685678_soprotivlenie_materialov_13.03.02_03_24.06.2026.pdf) |
 | Высшая математика (продвинутый уровень) | 2 | 30/–/16 | ЗО | [РПД](rza/rpd_684548_vysshaja_matematika_prodvinutyj_uroven_13.03.02_03_24.06.2026.pdf) · [Анн.](rza/annot_684548_vysshaja_matematika_prodvinutyj_uroven_13.03.02_03_24.06.2026.pdf) |
@@ -435,13 +435,21 @@ flowchart LR
 polytech/
 ├── README.md                ← этот файл: карта программы
 ├── rza/                     ← официальные документы (PDF)
-└── subjects/                ← гайды по предметам, один файл на дисциплину
-    ├── toe-cepi.md
-    ├── relejnaja-zaschita-ees.md
+└── subjects/                ← гайды по предметам, одна папка на дисциплину
+    ├── toe-cepi/
+    │   ├── README.md                                            ← паспорт предмета
+    │   ├── ТОЭ. Теория электрических цепей — игрушечная версия.md
+    │   └── ТОЭ. Теория электрических цепей с нуля до продвинутого уровня.md
+    ├── relejnaja-zaschita-ees/
     └── ...
 ```
 
-**Шаблон гайда по предмету** (`subjects/<предмет>.md`):
+В каждой папке три файла:
+- **`README.md`** — паспорт предмета (по шаблону ниже): часы, баллы, лабы, вопросы к экзамену, план подготовки;
+- **игрушечная версия** — самая суть «на пальцах», строгие определения с разбором и ~10 полностью решённых задач;
+- **полный гайд** «с нуля до продвинутого уровня» — подробный конспект всего курса с тренажёром.
+
+**Шаблон паспорта предмета** (`subjects/<предмет>/README.md`):
 1. **Паспорт** — семестр, з.е., часы, форма контроля, высшая школа, ссылки на РПД.
 2. **Зачем этот предмет** — место в программе, на что опирается и где пригодится дальше.
 3. **Содержание по разделам** — темы из РПД с пояснением человеческим языком.
@@ -453,7 +461,7 @@ polytech/
 **Очередь гайдов** (☐ — ещё нет, ☑ — готово):
 
 *Профиль — в первую очередь*
-- ☐ ТОЭ. Теория электрических цепей (сем. 3–4)
+- ☑ [ТОЭ. Теория электрических цепей](subjects/toe-cepi/README.md) (сем. 3–4)
 - ☐ ТОЭ. Теория электромагнитного поля (сем. 5)
 - ☐ Электрические машины (сем. 5)
 - ☐ Математические задачи энергетики (сем. 5)
