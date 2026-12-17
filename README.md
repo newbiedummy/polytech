@@ -241,7 +241,7 @@ flowchart LR
 
 | Дисциплина | з.е. | Лек/Лаб/Пр | Контроль | Документы |
 |---|---|---|---|---|
-| **Электрические машины** | 5 | 44/30/– | **Э** | [РПД](rza/rpd_683555_elektricheskie_mashiny_13.03.02_03.pdf) · [Анн.](rza/annot_683555_elektricheskie_mashiny_13.03.02_03.pdf) |
+| **[Электрические машины](subjects/elektricheskie-mashiny/README.md)** | 5 | 44/30/– | **Э** | [РПД](rza/rpd_683555_elektricheskie_mashiny_13.03.02_03.pdf) · [Анн.](rza/annot_683555_elektricheskie_mashiny_13.03.02_03.pdf) |
 | Общая энергетика | 5 | 44/–/– | **Э** | *нет в репозитории* |
 | **Техника высоких напряжений** | 5 | 30/14/14 | **Э** | [РПД](rza/rpd_650149_tehnika_vysokih_naprjazhenij_13.03.02_03.pdf) · [Анн.](rza/annot_650149_tehnika_vysokih_naprjazhenij_13.03.02_03.pdf) |
 | **Математические задачи энергетики** | 5 | 30/14/14 | **Э** | [РПД](rza/rpd_687022_matematicheskie_zadachi_energetiki_13.03.02_03.pdf) · [Анн.](rza/annot_687022_matematicheskie_zadachi_energetiki_13.03.02_03.pdf) |
@@ -441,6 +441,7 @@ polytech/
     │   ├── ТОЭ. Теория электрических цепей — игрушечная версия.md
     │   └── ТОЭ. Теория электрических цепей с нуля до продвинутого уровня.md
     ├── toe-pole/                                                ← ТОЭ. Теория электромагнитного поля
+    ├── elektricheskie-mashiny/                                  ← Электрические машины
     ├── relejnaja-zaschita-ees/
     └── ...
 ```
@@ -464,7 +465,7 @@ polytech/
 *Профиль — в первую очередь*
 - ☑ [ТОЭ. Теория электрических цепей](subjects/toe-cepi/README.md) (сем. 3–4)
 - ☑ [ТОЭ. Теория электромагнитного поля](subjects/toe-pole/README.md) (сем. 5)
-- ☐ Электрические машины (сем. 5)
+- ☑ [Электрические машины](subjects/elektricheskie-mashiny/README.md) (сем. 5)
 - ☐ Математические задачи энергетики (сем. 5)
 - ☐ Техника высоких напряжений (сем. 5)
 - ☐ Основы автоматического управления в энергетике (сем. 6)
