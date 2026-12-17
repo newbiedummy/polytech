@@ -245,7 +245,7 @@ flowchart LR
 | Общая энергетика | 5 | 44/–/– | **Э** | *нет в репозитории* |
 | **Техника высоких напряжений** | 5 | 30/14/14 | **Э** | [РПД](rza/rpd_650149_tehnika_vysokih_naprjazhenij_13.03.02_03.pdf) · [Анн.](rza/annot_650149_tehnika_vysokih_naprjazhenij_13.03.02_03.pdf) |
 | **Математические задачи энергетики** | 5 | 30/14/14 | **Э** | [РПД](rza/rpd_687022_matematicheskie_zadachi_energetiki_13.03.02_03.pdf) · [Анн.](rza/annot_687022_matematicheskie_zadachi_energetiki_13.03.02_03.pdf) |
-| ТОЭ. Теория электромагнитного поля | 3 | 30/14/14 | ЗО, **КР** | [РПД](rza/rpd_684135_teoreticheskie_osnovy_elektrotehniki_teorija_elektromagnitnogo_polja_13.03.02_03.pdf) · [Анн.](rza/annot_684135_teoreticheskie_osnovy_elektrotehniki_teorija_elektromagnitnogo_polja_13.03.02_03.pdf) |
+| **[ТОЭ. Теория электромагнитного поля](subjects/toe-pole/README.md)** | 3 | 30/14/14 | ЗО, **КР** | [РПД](rza/rpd_684135_teoreticheskie_osnovy_elektrotehniki_teorija_elektromagnitnogo_polja_13.03.02_03.pdf) · [Анн.](rza/annot_684135_teoreticheskie_osnovy_elektrotehniki_teorija_elektromagnitnogo_polja_13.03.02_03.pdf) |
 | Иностранный язык: профессионально-ориентированный курс, ч. 2 | 5 | –/–/44 | З | [РПД](rza/rpd_687183_inostrannyj_jazyk_professionalno_orientirovannyj_kurs_13.03.02_03_24.06.2026.pdf) · [Анн.](rza/annot_687183_inostrannyj_jazyk_professionalno_orientirovannyj_kurs_13.03.02_03_24.06.2026.pdf) |
 | Элективный модуль мобильности, ч. 1 ² | 3 | 2/–/– | З | см. [§5](#5-дисциплины-по-выбору) |
 
@@ -440,6 +440,7 @@ polytech/
     │   ├── README.md                                            ← паспорт предмета
     │   ├── ТОЭ. Теория электрических цепей — игрушечная версия.md
     │   └── ТОЭ. Теория электрических цепей с нуля до продвинутого уровня.md
+    ├── toe-pole/                                                ← ТОЭ. Теория электромагнитного поля
     ├── relejnaja-zaschita-ees/
     └── ...
 ```
@@ -462,7 +463,7 @@ polytech/
 
 *Профиль — в первую очередь*
 - ☑ [ТОЭ. Теория электрических цепей](subjects/toe-cepi/README.md) (сем. 3–4)
-- ☐ ТОЭ. Теория электромагнитного поля (сем. 5)
+- ☑ [ТОЭ. Теория электромагнитного поля](subjects/toe-pole/README.md) (сем. 5)
 - ☐ Электрические машины (сем. 5)
 - ☐ Математические задачи энергетики (сем. 5)
 - ☐ Техника высоких напряжений (сем. 5)
